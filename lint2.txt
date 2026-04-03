@@ -1,0 +1,45 @@
+
+> news-portal@0.1.0 lint
+> eslint
+
+
+C:\Users\sayed rady\Desktop\news-portal\app\admin\users\page.tsx
+  52:9  warning  Unused eslint-disable directive (no problems were reported from 'react-hooks/set-state-in-effect')
+  72:9  warning  Unused eslint-disable directive (no problems were reported from 'react-hooks/set-state-in-effect')
+  87:9  warning  Unused eslint-disable directive (no problems were reported from 'react-hooks/set-state-in-effect')
+
+C:\Users\sayed rady\Desktop\news-portal\app\api\articles\route.ts
+  28:69  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\sayed rady\Desktop\news-portal\app\api\categories\route.ts
+  15:12  warning  'error' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\sayed rady\Desktop\news-portal\app\api\comments\route.ts
+  14:56  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\sayed rady\Desktop\news-portal\app\api\search\route.ts
+  26:48  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\sayed rady\Desktop\news-portal\app\article\[slug]\page.tsx
+  37:29  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\sayed rady\Desktop\news-portal\app\category\[slug]\page.tsx
+  37:58  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\sayed rady\Desktop\news-portal\app\latest\page.tsx
+  24:58  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\sayed rady\Desktop\news-portal\app\page.tsx
+  35:29  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\sayed rady\Desktop\news-portal\components\ui\BreakingNewsTicker.tsx
+  42:29  warning  'i' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\sayed rady\Desktop\news-portal\scripts\export-sqlite.js
+  1:18  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  2:12  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  3:14  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+Γ£û 15 problems (10 errors, 5 warnings)
+  0 errors and 3 warnings potentially fixable with the `--fix` option.
+

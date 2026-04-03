@@ -1,0 +1,159 @@
+
+> news-portal@0.1.0 lint
+> eslint
+
+
+C:\Users\sayed rady\Desktop\news-portal\app\admin\articles\[id]\edit\page.tsx
+   66:9   warning  'generateSlug' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  114:29  error    Unexpected any. Specify a different type           @typescript-eslint/no-explicit-any
+
+C:\Users\sayed rady\Desktop\news-portal\app\admin\articles\new\page.tsx
+  87:29  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\sayed rady\Desktop\news-portal\app\admin\categories\page.tsx
+  39:5  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\sayed rady\Desktop\news-portal\app\admin\categories\page.tsx:39:5
+  37 |
+  38 |   useEffect(() => {
+> 39 |     fetchCategories();
+     |     ^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  40 |   }, []);
+  41 |
+  42 |   const handleAddSubmit = async (e: React.FormEvent) => {  react-hooks/set-state-in-effect
+
+C:\Users\sayed rady\Desktop\news-portal\app\admin\comments\page.tsx
+  35:5  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\sayed rady\Desktop\news-portal\app\admin\comments\page.tsx:35:5
+  33 |
+  34 |   useEffect(() => {
+> 35 |     fetchComments();
+     |     ^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  36 |   }, []);
+  37 |
+  38 |   const handleUpdateStatus = async (id: string, status: string) => {  react-hooks/set-state-in-effect
+
+C:\Users\sayed rady\Desktop\news-portal\app\admin\page.tsx
+  5:53  warning  'ImageIcon' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\sayed rady\Desktop\news-portal\app\admin\settings\page.tsx
+  17:19  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\sayed rady\Desktop\news-portal\app\admin\settings\page.tsx:17:19
+  15 |       if (savedSettings) {
+  16 |         const { name, lang, desc } = JSON.parse(savedSettings);
+> 17 |         if (name) setSiteName(name);
+     |                   ^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  18 |         if (lang) setLanguage(lang);
+  19 |         if (desc) setDescription(desc);
+  20 |       }  react-hooks/set-state-in-effect
+
+C:\Users\sayed rady\Desktop\news-portal\app\admin\users\page.tsx
+  38:5   error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\sayed rady\Desktop\news-portal\app\admin\users\page.tsx:38:5
+  36 |
+  37 |   useEffect(() => {
+> 38 |     fetchUsers();
+     |     ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  39 |   }, []);
+  40 |
+  41 |   const handleAddSubmit = async (e: React.FormEvent) => {  react-hooks/set-state-in-effect
+  98:21  error  Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               @typescript-eslint/no-explicit-any
+
+C:\Users\sayed rady\Desktop\news-portal\app\api\articles\[id]\route.ts
+  27:20  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  52:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\sayed rady\Desktop\news-portal\app\api\articles\route.ts
+  28:43  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  75:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\sayed rady\Desktop\news-portal\app\api\categories\route.ts
+  15:12  warning  'error' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\sayed rady\Desktop\news-portal\app\api\comments\route.ts
+  14:56  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\sayed rady\Desktop\news-portal\app\api\search\route.ts
+  26:48  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\sayed rady\Desktop\news-portal\app\article\[slug]\page.tsx
+  37:29  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\sayed rady\Desktop\news-portal\app\category\[slug]\page.tsx
+  37:58  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\sayed rady\Desktop\news-portal\app\latest\page.tsx
+  24:58  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\sayed rady\Desktop\news-portal\app\page.tsx
+  35:29  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\sayed rady\Desktop\news-portal\app\search\page.tsx
+   91:130  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+   91:212  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  116:97   error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  116:121  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+C:\Users\sayed rady\Desktop\news-portal\components\article\ShareButtons.tsx
+  3:8  warning  'Link' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\sayed rady\Desktop\news-portal\components\layout\Header.tsx
+  27:7  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\sayed rady\Desktop\news-portal\components\layout\Header.tsx:27:7
+  25 |     if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+  26 |       document.documentElement.classList.add('dark');
+> 27 |       setIsDark(true);
+     |       ^^^^^^^^^ Avoid calling setState() directly within an effect
+  28 |     }
+  29 |   }, []);
+  30 |  react-hooks/set-state-in-effect
+
+C:\Users\sayed rady\Desktop\news-portal\components\ui\BreakingNewsTicker.tsx
+  42:29  warning  'i' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\sayed rady\Desktop\news-portal\lib\session.ts
+  1:10  warning  'NextRequest' is defined but never used   @typescript-eslint/no-unused-vars
+  1:23  warning  'NextResponse' is defined but never used  @typescript-eslint/no-unused-vars
+  3:44  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\sayed rady\Desktop\news-portal\scripts\export-sqlite.js
+  1:18  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  2:12  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  3:14  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+Γ£û 33 problems (26 errors, 7 warnings)
+
